@@ -105,6 +105,7 @@ private:
     int localIndexForIndex(const QString& channel, int index) const;
     int faultCodeForType(const QString& channel, const QString& faultType) const;
     bool statusCodeMatches(const QString& channel, const QString& faultType, int statusCode) const;
+    bool statusCodesEqual(const QString& channel, int expectedCode, int actualCode) const;
     bool parseStatusValues(const QString& text, int* id, QVector<int>* rValues, QVector<int>* cValues) const;
     QString buildFaultFrame(const QString& channel, int index, const QString& faultType, bool on) const;
     QString makeStateId(const QString& channel, int index, const QString& faultType) const;
