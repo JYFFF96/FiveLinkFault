@@ -277,6 +277,19 @@ bool Backend::statusCodeMatches(const QString& channel, const QString& faultType
     return statusCode == faultCodeForType(ch, type);
 }
 
+bool Backend::statusCodesEqual(const QString& channel, int expectedCode, int actualCode) const
+{
+    const QString ch = channel.trimmed().toUpper();
+
+    // 通讯系统 C：协议返回值 2 和 3 均表示短路，比较前统一归一化。
+    if (ch == QStringLiteral("C")) {
+        if (expectedCode == 2 || expectedCode == 3) expectedCode = 3;
+        if (actualCode == 2 || actualCode == 3) actualCode = 3;
+    }
+
+    return expectedCode == actualCode;
+}
+
 QString Backend::buildFaultFrame(const QString& channel, int index, const QString& faultType, bool on) const
 {
     const QString ch = channel.trimmed().toUpper();
@@ -437,8 +450,8 @@ QVariantList Backend::buildDetailResultsFromMaps(const QHash<QString, int>& expe
         row.insert(QStringLiteral("pointName"), meta.point);
         row.insert(QStringLiteral("faultType"), actType);
         row.insert(QStringLiteral("faultDiagnosis"), expType);
-        row.insert(QStringLiteral("diagnosisResult"), expCode == actCode ? QStringLiteral("正确") : QStringLiteral("错误"));
-        row.insert(QStringLiteral("ok"), expCode == actCode);
+        row.insert(QStringLiteral("diagnosisResult"), statusCodesEqual(meta.channel, expCode, actCode) ? QStringLiteral("正确") : QStringLiteral("错误"));
+        row.insert(QStringLiteral("ok"), statusCodesEqual(meta.channel, expCode, actCode));
         rows.append(row);
     }
     return rows;
@@ -781,8 +794,8 @@ QVariantList Backend::buildChannelResultRows(const QString& channel) const
         row.insert(QStringLiteral("expectedCode"), expCode);
         row.insert(QStringLiteral("actualCode"), received ? actCode : -1);
         row.insert(QStringLiteral("received"), received);
-        row.insert(QStringLiteral("ok"), received && expCode == actCode);
-        row.insert(QStringLiteral("result"), received ? (expCode == actCode ? QStringLiteral("正确") : QStringLiteral("错误")) : QStringLiteral("等待"));
+        row.insert(QStringLiteral("ok"), received && statusCodesEqual(ch, expCode, actCode));
+        row.insert(QStringLiteral("result"), received ? (statusCodesEqual(ch, expCode, actCode) ? QStringLiteral("正确") : QStringLiteral("错误")) : QStringLiteral("等待"));
         rows.append(row);
     }
 
@@ -862,7 +875,9 @@ void Backend::buildResultModel()
             const int boardId = boardIdForIndex(meta.channel, meta.index);
             if (!m_receivedBoardIds.contains(boardId)) continue;
             hasAny = true;
-            if (m_lastExpectedStatus.value(pk, 0) != m_lastActualStatus.value(pk, 0)) ok = false;
+            if (!statusCodesEqual(channel,
+                                     m_lastExpectedStatus.value(pk, 0),
+                                     m_lastActualStatus.value(pk, 0))) ok = false;
         }
         QVariantMap row;
         row.insert(QStringLiteral("systemName"), systemName);
@@ -902,7 +917,7 @@ void Backend::buildMergedDetailResultModel()
             row.insert(QStringLiteral("pointText"), meta.point.isEmpty() ? QStringLiteral("%1%2").arg(ch).arg(meta.index) : meta.point);
             row.insert(QStringLiteral("setTypeText"), received ? typeTextForCode(ch, actCode) : QStringLiteral("等待返回"));
             row.insert(QStringLiteral("judgeTypeText"), expCode > 0 ? typeTextForCode(ch, expCode) : QStringLiteral("未选择"));
-            row.insert(QStringLiteral("ok"), received && expCode == actCode);
+            row.insert(QStringLiteral("ok"), received && statusCodesEqual(ch, expCode, actCode));
             row.insert(QStringLiteral("received"), received);
             rows.append(row);
         }
@@ -937,7 +952,7 @@ void Backend::buildDetailResultModel(const QString& systemName)
         row.insert(QStringLiteral("pointText"), meta.point.isEmpty() ? QStringLiteral("%1%2").arg(ch).arg(meta.index) : meta.point);
         row.insert(QStringLiteral("setTypeText"), received ? typeTextForCode(ch, actCode) : QStringLiteral("等待返回"));
         row.insert(QStringLiteral("judgeTypeText"), expCode > 0 ? typeTextForCode(ch, expCode) : QStringLiteral("未选择"));
-        row.insert(QStringLiteral("ok"), received && expCode == actCode);
+        row.insert(QStringLiteral("ok"), received && statusCodesEqual(ch, expCode, actCode));
         row.insert(QStringLiteral("received"), received);
         rows.append(row);
     }
