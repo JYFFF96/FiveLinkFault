@@ -220,7 +220,7 @@ int Backend::boardIdForIndex(const QString& channel, int index) const
 {
     if (index <= 0) return -1;
     const QString ch = channel.trimmed().toUpper();
-    const int perBoard = (ch == QStringLiteral("C")) ? 8 : 20;
+    const int perBoard = (ch == QStringLiteral("C")) ? 12 : 20;
     return (index - 1) / perBoard;
 }
 
@@ -228,7 +228,7 @@ int Backend::localIndexForIndex(const QString& channel, int index) const
 {
     if (index <= 0) return -1;
     const QString ch = channel.trimmed().toUpper();
-    const int perBoard = (ch == QStringLiteral("C")) ? 8 : 20;
+    const int perBoard = (ch == QStringLiteral("C")) ? 12 : 20;
     return ((index - 1) % perBoard) + 1;
 }
 
@@ -237,7 +237,7 @@ int Backend::faultCodeForType(const QString& channel, const QString& faultType) 
     const QString ch = channel.trimmed().toUpper();
     const QString type = faultType.trimmed().toLower();
     if (type == QStringLiteral("open")) return 1;
-    if (type == QStringLiteral("short")) return ch == QStringLiteral("C") ? 3 : 2;
+    if (type == QStringLiteral("short")) return ch == QStringLiteral("C") ? 2 : 2;
     if (type == QStringLiteral("loose")) return ch == QStringLiteral("C") ? 4 : 3;
     return 0;
 }
@@ -433,7 +433,7 @@ QHash<QString, int> Backend::parseDiagValueMap(const QString& text, bool selecte
 
         const QVector<int> cValues = parseList(cName);
         for (int i = 0; i < cValues.size(); ++i) {
-            const int globalIndex = boardId * 8 + i + 1;
+            const int globalIndex = boardId * 12 + i + 1;
             ret.insert(diagKey(QStringLiteral("C"), globalIndex), cValues.at(i));
         }
     }

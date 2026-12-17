@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AppConfig>
+    <AppTitle>空调故障设置软件</AppTitle>
+    <Commands>
+        <ResetFrame>#ID:0;R:1,2,3,4,5,6,7,8,9,10,11,12,13,14,15;RS:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0;C:1,2,3,4,5;CS:0,0,0,0,0;%</ResetFrame>
+        <ReadFrame>#ID:0;READ;%</ReadFrame>
+    </Commands>
+    <FaultPages>
+        <Page id="fiveLink" title="空调故障设置">
+            <Section title="电源系统故障设置">
+                <Fault text="热管理电源 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="热管理电源 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="热管理电源 虚接" clickable="true" index="1" faultType="loose" />
+                <Fault text="电磁阀控制端口6 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="电磁阀控制端口6 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="电磁阀控制端口6 虚接" clickable="true" index="2" faultType="loose" />
+                <Fault text="电磁阀控制端口5 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="电磁阀控制端口5 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="电磁阀控制端口5 虚接" clickable="true" index="3" faultType="loose" />
+                <Fault text="双向电子膨胀阀控制B 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="双向电子膨胀阀控制B 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="双向电子膨胀阀控制B 虚接" clickable="true" index="4" faultType="loose" />
+                <Fault text="双向电子膨胀阀控制A 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="双向电子膨胀阀控制A 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="双向电子膨胀阀控制A 虚接" clickable="true" index="5" faultType="loose" />
+                <Fault text="蒸发器电子膨胀阀控制B 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="蒸发器电子膨胀阀控制B 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="蒸发器电子膨胀阀控制B 虚接" clickable="true" index="6" faultType="loose" />
+                <Fault text="蒸发器电子膨胀阀控制A 短路" clickable="true" index="7" faultType="short" />
+                <Fault text="蒸发器电子膨胀阀控制A 断路" clickable="true" index="7" faultType="open" />
+                <Fault text="蒸发器电子膨胀阀控制A 虚接" clickable="true" index="7" faultType="loose" />
+                <Fault text="主驾冷暖风门电机电源2 短路" clickable="true" index="8" faultType="short" />
+                <Fault text="主驾冷暖风门电机电源2 断路" clickable="true" index="8" faultType="open" />
+                <Fault text="主驾冷暖风门电机电源2 虚接" clickable="true" index="8" faultType="loose" />
+                <Fault text="主驾冷暖风门电机电源1 短路" clickable="true" index="9" faultType="short" />
+                <Fault text="主驾冷暖风门电机电源1 断路" clickable="true" index="9" faultType="open" />
+                <Fault text="主驾冷暖风门电机电源1 虚接" clickable="true" index="9" faultType="loose" />
+                <Fault text="模式风门电机信号电源 短路" clickable="true" index="10" faultType="short" />
+                <Fault text="模式风门电机信号电源 断路" clickable="true" index="10" faultType="open" />
+                <Fault text="模式风门电机信号电源 虚接" clickable="true" index="10" faultType="loose" />
+                <Fault text="模式风门电机电源2 短路" clickable="true" index="11" faultType="short" />
+                <Fault text="模式风门电机电源2 断路" clickable="true" index="11" faultType="open" />
+                <Fault text="模式风门电机电源2 虚接" clickable="true" index="11" faultType="loose" />
+                <Fault text="模式风门电机电源1 短路" clickable="true" index="12" faultType="short" />
+                <Fault text="模式风门电机电源1 断路" clickable="true" index="12" faultType="open" />
+                <Fault text="模式风门电机电源1 虚接" clickable="true" index="12" faultType="loose" />
+                <Fault text="内外循环风门电机电源2 短路" clickable="true" index="13" faultType="short" />
+                <Fault text="内外循环风门电机电源2 断路" clickable="true" index="13" faultType="open" />
+                <Fault text="内外循环风门电机电源2 虚接" clickable="true" index="13" faultType="loose" />
+                <Fault text="内外循环风门电机电源1 短路" clickable="true" index="14" faultType="short" />
+                <Fault text="内外循环风门电机电源1 断路" clickable="true" index="14" faultType="open" />
+                <Fault text="内外循环风门电机电源1 虚接" clickable="true" index="14" faultType="loose" />
+                <Fault text="压缩机IG电源 短路" clickable="true" index="15" faultType="short" />
+                <Fault text="压缩机IG电源 断路" clickable="true" index="15" faultType="open" />
+                <Fault text="压缩机IG电源 虚接" clickable="true" index="15" faultType="loose" />
+            </Section>
+            <Section title="通讯系统故障设置">
+                <Fault text="压缩机出口压力传感器信号 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="压缩机出口压力传感器信号 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="压缩机出口压力传感器信号 虚接" clickable="true" index="1" faultType="loose" />
+                <Fault text="鼓风机控制信号 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="鼓风机控制信号 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="鼓风机控制信号 虚接" clickable="true" index="2" faultType="loose" />
+                <Fault text="模式风门电机信号 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="模式风门电机信号 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="模式风门电机信号 虚接" clickable="true" index="3" faultType="loose" />
+                <Fault text="压缩机CAN-H 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="压缩机CAN-H 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="压缩机CAN-H 虚接" clickable="true" index="4" faultType="loose" />
+                <Fault text="压缩机CAN-L 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="压缩机CAN-L 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="压缩机CAN-L 虚接" clickable="true" index="5" faultType="loose" />
+            </Section>
+        </Page>
+    </FaultPages>
+</AppConfig>

@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AppConfig>
+    <AppTitle>电器故障设置软件</AppTitle>
+    <Commands>
+        <ResetFrame>#ID:0;R:1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18;RS:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0;C:1,2,3,4,5,6,7,8;CS:0,0,0,0,0,0,0,0;%</ResetFrame>
+        <ReadFrame>#ID:0;READ;%</ReadFrame>
+        <ResetFrame>#ID:1;C:1,2,3;CS:0,0,0;%</ResetFrame>
+        <ReadFrame>#ID:1;READ;%</ReadFrame>
+    </Commands>
+    <FaultPages>
+        <Page id="fiveLink" title="电器故障设置">
+            <Section title="电源系统故障设置">
+                <Fault text="左前门锁电机电源 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="左前门锁电机电源 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="左前门锁电机电源 虚接" clickable="true" index="1" faultType="loose" />
+                <Fault text="左前门锁电机电源 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="左前门锁电机电源 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="左前门锁电机电源 虚接" clickable="true" index="2" faultType="loose" />
+                <Fault text="左后视镜-左右调节 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="左后视镜-左右调节 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="左后视镜-左右调节 虚接" clickable="true" index="3" faultType="loose" />
+                <Fault text="左后视镜-调节公共端 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="左后视镜-调节公共端 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="左后视镜-调节公共端 虚接" clickable="true" index="4" faultType="loose" />
+                <Fault text="左后视镜-上下调节 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="左后视镜-上下调节 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="左后视镜-上下调节 虚接" clickable="true" index="5" faultType="loose" />
+                <Fault text="左后视镜-折叠 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="左后视镜-折叠 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="左后视镜-折叠 虚接" clickable="true" index="6" faultType="loose" />
+                <Fault text="左后视镜-展开 短路" clickable="true" index="7" faultType="short" />
+                <Fault text="左后视镜-展开 断路" clickable="true" index="7" faultType="open" />
+                <Fault text="左后视镜-展开 虚接" clickable="true" index="7" faultType="loose" />
+                <Fault text="智能进入电源故障 短路" clickable="true" index="8" faultType="short" />
+                <Fault text="智能进入电源故障 断路" clickable="true" index="8" faultType="open" />
+                <Fault text="智能进入电源故障 虚接" clickable="true" index="8" faultType="loose" />
+                <Fault text="左前转向灯电源 短路" clickable="true" index="9" faultType="short" />
+                <Fault text="左前转向灯电源 断路" clickable="true" index="9" faultType="open" />
+                <Fault text="左前转向灯电源 虚接" clickable="true" index="9" faultType="loose" />
+                <Fault text="左日行灯 短路" clickable="true" index="10" faultType="short" />
+                <Fault text="左日行灯 断路" clickable="true" index="10" faultType="open" />
+                <Fault text="左日行灯 虚接" clickable="true" index="10" faultType="loose" />
+                <Fault text="前大灯远光灯 短路" clickable="true" index="11" faultType="short" />
+                <Fault text="前大灯远光灯 断路" clickable="true" index="11" faultType="open" />
+                <Fault text="前大灯远光灯 虚接" clickable="true" index="11" faultType="loose" />
+                <Fault text="近光-调光电机 短路" clickable="true" index="12" faultType="short" />
+                <Fault text="近光-调光电机 断路" clickable="true" index="12" faultType="open" />
+                <Fault text="近光-调光电机 虚接" clickable="true" index="12" faultType="loose" />
+                <Fault text="雨刮开关继电器 短路" clickable="true" index="13" faultType="short" />
+                <Fault text="雨刮开关继电器 断路" clickable="true" index="13" faultType="open" />
+                <Fault text="雨刮开关继电器 虚接" clickable="true" index="13" faultType="loose" />
+                <Fault text="雨刮速度继电器 短路" clickable="true" index="14" faultType="short" />
+                <Fault text="雨刮速度继电器 断路" clickable="true" index="14" faultType="open" />
+                <Fault text="雨刮速度继电器 虚接" clickable="true" index="14" faultType="loose" />
+                <Fault text="雨刮复位 短路" clickable="true" index="15" faultType="short" />
+                <Fault text="雨刮复位 断路" clickable="true" index="15" faultType="open" />
+                <Fault text="雨刮复位 虚接" clickable="true" index="15" faultType="loose" />
+                <Fault text="制动灯 短路" clickable="true" index="16" faultType="short" />
+                <Fault text="制动灯 断路" clickable="true" index="16" faultType="open" />
+                <Fault text="制动灯 虚接" clickable="true" index="16" faultType="loose" />
+                <Fault text="左前车窗电机 短路" clickable="true" index="17" faultType="short" />
+                <Fault text="左前车窗电机 断路" clickable="true" index="17" faultType="open" />
+                <Fault text="左前车窗电机 虚接" clickable="true" index="17" faultType="loose" />
+                <Fault text="右外后视镜公共端 短路" clickable="true" index="18" faultType="short" />
+                <Fault text="右外后视镜公共端 断路" clickable="true" index="18" faultType="open" />
+                <Fault text="右外后视镜公共端 虚接" clickable="true" index="18" faultType="loose" />
+            </Section>
+            <Section title="通讯系统故障设置">
+                <Fault text="左前门窗组合开关-左前信号 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="左前门窗组合开关-左前信号 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="左前门窗组合开关-左前信号 虚接" clickable="true" index="1" faultType="loose" />
+                <Fault text="左前门窗组合开关-右前信号 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="左前门窗组合开关-右前信号 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="左前门窗组合开关-右前信号 虚接" clickable="true" index="2" faultType="loose" />
+                <Fault text="左前门窗组合开关-左后信号 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="左前门窗组合开关-左后信号 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="左前门窗组合开关-左后信号 虚接" clickable="true" index="3" faultType="loose" />
+                <Fault text="左前门窗组合开关-右后信号 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="左前门窗组合开关-右后信号 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="左前门窗组合开关-右后信号 虚接" clickable="true" index="4" faultType="loose" />
+                <Fault text="左前门锁开门信号 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="左前门锁开门信号 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="左前门锁开门信号 虚接" clickable="true" index="5" faultType="loose" />
+                <Fault text="左前门锁解锁信号 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="左前门锁解锁信号 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="左前门锁解锁信号 虚接" clickable="true" index="6" faultType="loose" />
+                <Fault text="外后视镜调节开关信号 短路" clickable="true" index="7" faultType="short" />
+                <Fault text="外后视镜调节开关信号 断路" clickable="true" index="7" faultType="open" />
+                <Fault text="外后视镜调节开关信号 虚接" clickable="true" index="7" faultType="loose" />
+                <Fault text="镜片调节左右选择和折叠 短路" clickable="true" index="8" faultType="short" />
+                <Fault text="镜片调节左右选择和折叠 断路" clickable="true" index="8" faultType="open" />
+                <Fault text="镜片调节左右选择和折叠 虚接" clickable="true" index="8" faultType="loose" />
+                <Fault text="组合开关CAN-H 短路" clickable="true" index="9" faultType="short" />
+                <Fault text="组合开关CAN-H 断路" clickable="true" index="9" faultType="open" />
+                <Fault text="组合开关CAN-H 虚接" clickable="true" index="9" faultType="loose" />
+                <Fault text="组合开关CAN-L 短路" clickable="true" index="10" faultType="short" />
+                <Fault text="组合开关CAN-L 断路" clickable="true" index="10" faultType="open" />
+                <Fault text="组合开关CAN-L 虚接" clickable="true" index="10" faultType="loose" />
+                <Fault text="右前门锁闭锁信号 短路" clickable="true" index="11" faultType="short" />
+                <Fault text="右前门锁闭锁信号 断路" clickable="true" index="11" faultType="open" />
+                <Fault text="右前门锁闭锁信号 虚接" clickable="true" index="11" faultType="loose" />
+            </Section>
+        </Page>
+    </FaultPages>
+</AppConfig>

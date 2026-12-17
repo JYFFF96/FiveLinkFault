@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AppConfig>
+    <AppTitle>电池故障设置软件</AppTitle>
+    <Commands>
+        <ResetFrame>#ID:0;R:1,2,3,4,5,6,7,8,9;RS:0,0,0,0,0,0,0,0,0;C:1,2,3,4,5,6;CS:0,0,0,0,0,0;%</ResetFrame>
+        <ReadFrame>#ID:0;READ;%</ReadFrame>
+    </Commands>
+    <FaultPages>
+        <Page id="fiveLink" title="电池故障设置">
+            <Section title="电源系统故障设置">
+                <Fault text="电池地线1 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="电池地线1 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="电池地线1 虚接" clickable="true" index="1" faultType="loose" />
+                <Fault text="电池地线2 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="电池地线2 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="电池地线2 虚接" clickable="true" index="2" faultType="loose" />
+                <Fault text="电池供电2 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="电池供电2 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="电池供电2 虚接" clickable="true" index="3" faultType="loose" />
+                <Fault text="电池供电1 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="电池供电1 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="电池供电1 虚接" clickable="true" index="4" faultType="loose" />
+                <Fault text="慢充锁枪电源 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="慢充锁枪电源 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="慢充锁枪电源 虚接" clickable="true" index="5" faultType="loose" />
+                <Fault text="慢充锁枪电源 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="慢充锁枪电源 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="慢充锁枪电源 虚接" clickable="true" index="6" faultType="loose" />
+                <Fault text="慢充CC信号 短路" clickable="true" index="7" faultType="short" />
+                <Fault text="慢充CC信号 断路" clickable="true" index="7" faultType="open" />
+                <Fault text="慢充CC信号 虚接" clickable="true" index="7" faultType="loose" />
+                <Fault text="高压互锁信号 短路" clickable="true" index="8" faultType="short" />
+                <Fault text="高压互锁信号 断路" clickable="true" index="8" faultType="open" />
+                <Fault text="高压互锁信号 虚接" clickable="true" index="8" faultType="loose" />
+                <Fault text="高压互锁信号 短路" clickable="true" index="9" faultType="short" />
+                <Fault text="高压互锁信号 断路" clickable="true" index="9" faultType="open" />
+                <Fault text="高压互锁信号 虚接" clickable="true" index="9" faultType="loose" />
+            </Section>
+            <Section title="通讯系统故障设置">
+                <Fault text="CAN-H 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="CAN-H 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="CAN-H 虚接" clickable="true" index="1" faultType="loose" />
+                <Fault text="CAN-L 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="CAN-L 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="CAN-L 虚接" clickable="true" index="2" faultType="loose" />
+                <Fault text="直流充电口温度2 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="直流充电口温度2 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="直流充电口温度2 虚接" clickable="true" index="3" faultType="loose" />
+                <Fault text="直流充电口温度1 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="直流充电口温度1 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="直流充电口温度1 虚接" clickable="true" index="4" faultType="loose" />
+                <Fault text="直流充电CAN-H 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="直流充电CAN-H 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="直流充电CAN-H 虚接" clickable="true" index="5" faultType="loose" />
+                <Fault text="直流充电CAN-L 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="直流充电CAN-L 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="直流充电CAN-L 虚接" clickable="true" index="6" faultType="loose" />
+            </Section>
+        </Page>
+    </FaultPages>
+</AppConfig>

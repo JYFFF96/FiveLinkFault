@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AppConfig>
+    <AppTitle>电机故障设置软件</AppTitle>
+    <Commands>
+        <ResetFrame>#ID:0;R:1,2,3,4,5,6,7,8,9,10,11,12,13;RS:0,0,0,0,0,0,0,0,0,0,0,0,0;C:1,2,3,4,5,6,7,8;CS:0,0,0,0,0,0,0,0;%</ResetFrame>
+        <ReadFrame>#ID:0;READ;%</ReadFrame>
+        <ResetFrame>#ID:1;C:1,2;CS:0,0;%</ResetFrame>
+        <ReadFrame>#ID:1;READ;%</ReadFrame>
+    </Commands>
+    <FaultPages>
+        <Page id="fiveLink" title="电机故障设置">
+            <Section title="电源系统故障设置">
+                <Fault text="控制器常电1（BK45B/20） 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="控制器常电1（BK45B/20） 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="控制器常电1（BK45B/20） 虚接" clickable="true" index="1" faultType="loose" />
+                <Fault text="控制器常电2（BK45B/21） 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="控制器常电2（BK45B/21） 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="控制器常电2（BK45B/21） 虚接" clickable="true" index="2" faultType="loose" />
+                <Fault text="刹车开关常火 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="刹车开关常火 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="刹车开关常火 虚接" clickable="true" index="3" faultType="loose" />
+                <Fault text="制动系统（IPB）IG火线 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="制动系统（IPB）IG火线 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="制动系统（IPB）IG火线 虚接" clickable="true" index="4" faultType="loose" />
+                <Fault text="转向电脑（EPS）IG火线 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="转向电脑（EPS）IG火线 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="转向电脑（EPS）IG火线 虚接" clickable="true" index="5" faultType="loose" />
+                <Fault text="油门踏板电源1 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="油门踏板电源1 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="油门踏板电源1 虚接" clickable="true" index="6" faultType="loose" />
+                <Fault text="油门踏板电源2 短路" clickable="true" index="7" faultType="short" />
+                <Fault text="油门踏板电源2 断路" clickable="true" index="7" faultType="open" />
+                <Fault text="油门踏板电源2 虚接" clickable="true" index="7" faultType="loose" />
+                <Fault text="油门踏板电源地1 短路" clickable="true" index="8" faultType="short" />
+                <Fault text="油门踏板电源地1 断路" clickable="true" index="8" faultType="open" />
+                <Fault text="油门踏板电源地1 虚接" clickable="true" index="8" faultType="loose" />
+                <Fault text="油门踏板电源地2 短路" clickable="true" index="9" faultType="short" />
+                <Fault text="油门踏板电源地2 断路" clickable="true" index="9" faultType="open" />
+                <Fault text="油门踏板电源地2 虚接" clickable="true" index="9" faultType="loose" />
+                <Fault text="左前轮速传感器信号 短路" clickable="true" index="10" faultType="short" />
+                <Fault text="左前轮速传感器信号 断路" clickable="true" index="10" faultType="open" />
+                <Fault text="左前轮速传感器信号 虚接" clickable="true" index="10" faultType="loose" />
+                <Fault text="左前轮速传感器电源 短路" clickable="true" index="11" faultType="short" />
+                <Fault text="左前轮速传感器电源 断路" clickable="true" index="11" faultType="open" />
+                <Fault text="左前轮速传感器电源 虚接" clickable="true" index="11" faultType="loose" />
+                <Fault text="后车身电脑IG电源 短路" clickable="true" index="12" faultType="short" />
+                <Fault text="后车身电脑IG电源 断路" clickable="true" index="12" faultType="open" />
+                <Fault text="后车身电脑IG电源 虚接" clickable="true" index="12" faultType="loose" />
+                <Fault text="换挡操控面板常电 短路" clickable="true" index="13" faultType="short" />
+                <Fault text="换挡操控面板常电 断路" clickable="true" index="13" faultType="open" />
+                <Fault text="换挡操控面板常电 虚接" clickable="true" index="13" faultType="loose" />
+            </Section>
+            <Section title="通讯系统故障设置">
+                <Fault text="8合一控制器CAN-H 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="8合一控制器CAN-H 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="8合一控制器CAN-H 虚接" clickable="true" index="1" faultType="loose" />
+                <Fault text="8合一控制器CAN-L 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="8合一控制器CAN-L 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="8合一控制器CAN-L 虚接" clickable="true" index="2" faultType="loose" />
+                <Fault text="油门踏板信号1 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="油门踏板信号1 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="油门踏板信号1 虚接" clickable="true" index="3" faultType="loose" />
+                <Fault text="油门踏板信号2 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="油门踏板信号2 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="油门踏板信号2 虚接" clickable="true" index="4" faultType="loose" />
+                <Fault text="转向电脑CAN-H 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="转向电脑CAN-H 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="转向电脑CAN-H 虚接" clickable="true" index="5" faultType="loose" />
+                <Fault text="转向电脑CAN-L 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="转向电脑CAN-L 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="转向电脑CAN-L 虚接" clickable="true" index="6" faultType="loose" />
+                <Fault text="后车身电脑CAN-H 短路" clickable="true" index="7" faultType="short" />
+                <Fault text="后车身电脑CAN-H 断路" clickable="true" index="7" faultType="open" />
+                <Fault text="后车身电脑CAN-H 虚接" clickable="true" index="7" faultType="loose" />
+                <Fault text="后车身电脑CAN-L 短路" clickable="true" index="8" faultType="short" />
+                <Fault text="后车身电脑CAN-L 断路" clickable="true" index="8" faultType="open" />
+                <Fault text="后车身电脑CAN-L 虚接" clickable="true" index="8" faultType="loose" />
+                <Fault text="换挡操控面板CAN-H 短路" clickable="true" index="9" faultType="short" />
+                <Fault text="换挡操控面板CAN-H 断路" clickable="true" index="9" faultType="open" />
+                <Fault text="换挡操控面板CAN-H 虚接" clickable="true" index="9" faultType="loose" />
+                <Fault text="换挡操控面板CAN-L 短路" clickable="true" index="10" faultType="short" />
+                <Fault text="换挡操控面板CAN-L 断路" clickable="true" index="10" faultType="open" />
+                <Fault text="换挡操控面板CAN-L 虚接" clickable="true" index="10" faultType="loose" />
+            </Section>
+        </Page>
+    </FaultPages>
+</AppConfig>

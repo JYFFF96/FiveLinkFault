@@ -1,73 +1,87 @@
 <?xml version='1.0' encoding='utf-8'?>
 <AppConfig>
-    <AppTitle>五联动空调故障设置软件</AppTitle>
+    <AppTitle>新能源汽车动力电池装调测试控制平台故障设置软件</AppTitle>
     <Commands>
         <ResetFrame>#ID:0;R:1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20;RS:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0;C:1,2,3,4,5,6,7,8;CS:0,0,0,0,0,0,0,0;%</ResetFrame>
         <ReadFrame>#ID:0;READ;%</ReadFrame>
     </Commands>
     <FaultPages>
-        <Page id="fiveLink" title="五联动故障设置">
+        <Page id="fiveLink" title="动力电池故障设置">
             <Section title="电源系统故障设置">
-                <Fault text="空调热管理集成模块供电-短路" clickable="true" index="1" faultType="short" />
-                <Fault text="空调热管理集成模块供电-断路" clickable="true" index="1" faultType="open" />
-                <Fault text="空调热管理集成模块供电-虚接" clickable="true" index="1" faultType="loose" />
-
-                <Fault text="电子阀控制端口6-短路" clickable="true" index="2" faultType="short" />
-                <Fault text="电子阀控制端口6-断路" clickable="true" index="2" faultType="open" />
-                <Fault text="电子阀控制端口6-虚接" clickable="true" index="2" faultType="loose" />
-
-                <Fault text="电子阀控制端口5-短路" clickable="true" index="3" faultType="short" />
-                <Fault text="电子阀控制端口5-断路" clickable="true" index="3" faultType="open" />
-                <Fault text="电子阀控制端口5-虚接" clickable="true" index="3" faultType="loose" />
-
-                <Fault text="蒸发器电子膨胀阀控制B-短路" clickable="true" index="4" faultType="short" />
-                <Fault text="蒸发器电子膨胀阀控制B-断路" clickable="true" index="4" faultType="open" />
-                <Fault text="蒸发器电子膨胀阀控制B-虚接" clickable="true" index="4" faultType="loose" />
-
-                <Fault text="蒸发器电子膨胀阀控制A-短路" clickable="true" index="5" faultType="short" />
-                <Fault text="蒸发器电子膨胀阀控制A-断路" clickable="true" index="5" faultType="open" />
-                <Fault text="蒸发器电子膨胀阀控制A-虚接" clickable="true" index="5" faultType="loose" />
-
-                <Fault text="压力传感器(压缩机出口)-短路" clickable="true" index="6" faultType="short" />
-                <Fault text="压力传感器(压缩机出口)-断路" clickable="true" index="6" faultType="open" />
-                <Fault text="压力传感器(压缩机出口)-虚接" clickable="true" index="6" faultType="loose" />
-
-                <Fault text="模式风门传感器电源线-短路" clickable="true" index="7" faultType="short" />
-                <Fault text="模式风门传感器电源线-断路" clickable="true" index="7" faultType="open" />
-                <Fault text="模式风门传感器电源线-虚接" clickable="true" index="7" faultType="loose" />
-
-                <Fault text="模式风门电机电源2-短路" clickable="true" index="8" faultType="short" />
-                <Fault text="模式风门电机电源2-断路" clickable="true" index="8" faultType="open" />
-                <Fault text="模式风门电机电源2-虚接" clickable="true" index="8" faultType="loose" />
-
-                <Fault text="模式风门电机电源1-短路" clickable="true" index="9" faultType="short" />
-                <Fault text="模式风门电机电源1-断路" clickable="true" index="9" faultType="open" />
-                <Fault text="模式风门电机电源1-虚接" clickable="true" index="9" faultType="loose" />
-
-                <Fault text="电动压缩机低压供电-短路" clickable="true" index="10" faultType="short" />
-                <Fault text="电动压缩机低压供电-断路" clickable="true" index="10" faultType="open" />
-                <Fault text="电动压缩机低压供电-虚接" clickable="true" index="10" faultType="loose" />
+                <!-- 短路对象：GND0 -->
+                <Fault text="BMS供电QC+ 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="BMS供电QC+ 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="BMS供电QC+ 虚接" clickable="true" index="1" faultType="loose" />
+                <!-- 短路对象：GND5 -->
+                <Fault text="显示屏供电 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="显示屏供电 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="显示屏供电 虚接" clickable="true" index="2" faultType="loose" />
+                <!-- 短路对象：GND -->
+                <Fault text="霍尔传感器供电VCC 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="霍尔传感器供电VCC 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="霍尔传感器供电VCC 虚接" clickable="true" index="3" faultType="loose" />
+                <!-- 短路对象：GND0 -->
+                <Fault text="BMS常电P+ 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="BMS常电P+ 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="BMS常电P+ 虚接" clickable="true" index="4" faultType="loose" />
+                <!-- 短路对象：GND1 -->
+                <Fault text="充电继电器KG1 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="充电继电器KG1 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="充电继电器KG1 虚接" clickable="true" index="5" faultType="loose" />
+                <!-- 短路对象：GND2 -->
+                <Fault text="主正继电器KG2 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="主正继电器KG2 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="主正继电器KG2 虚接" clickable="true" index="6" faultType="loose" />
+                <!-- 短路对象：GND3 -->
+                <Fault text="预充继电器KG3 短路" clickable="true" index="7" faultType="short" />
+                <Fault text="预充继电器KG3 断路" clickable="true" index="7" faultType="open" />
+                <Fault text="预充继电器KG3 虚接" clickable="true" index="7" faultType="loose" />
+                <!-- 短路对象：GND4 -->
+                <Fault text="主负继电器KG4 短路" clickable="true" index="8" faultType="short" />
+                <Fault text="主负继电器KG4 断路" clickable="true" index="8" faultType="open" />
+                <Fault text="主负继电器KG4 虚接" clickable="true" index="8" faultType="loose" />
+                <!-- 短路对象：GND6 -->
+                <Fault text="绝缘测试仪供电KG6 短路" clickable="true" index="9" faultType="short" />
+                <Fault text="绝缘测试仪供电KG6 断路" clickable="true" index="9" faultType="open" />
+                <Fault text="绝缘测试仪供电KG6 虚接" clickable="true" index="9" faultType="loose" />
+                <!-- 短路对象：T- -->
+                <Fault text="温度传感器T3 短路" clickable="true" index="10" faultType="short" />
+                <Fault text="温度传感器T3 断路" clickable="true" index="10" faultType="open" />
+                <Fault text="温度传感器T3 虚接" clickable="true" index="10" faultType="loose" />
+                <!-- 短路对象：T- -->
+                <Fault text="温度传感器T8 短路" clickable="true" index="11" faultType="short" />
+                <Fault text="温度传感器T8 断路" clickable="true" index="11" faultType="open" />
+                <Fault text="温度传感器T8 虚接" clickable="true" index="11" faultType="loose" />
             </Section>
             <Section title="通讯系统故障设置">
-                <Fault text="温度压力传感器压力采集信号-短路" clickable="true" index="1" faultType="short" />
-                <Fault text="温度压力传感器压力采集信号-断路" clickable="true" index="1" faultType="open" />
-                <Fault text="温度压力传感器压力采集信号-虚接" clickable="true" index="1" faultType="loose" />
-
-                <Fault text="温度压力传感器温度采集信号-短路" clickable="true" index="2" faultType="short" />
-                <Fault text="温度压力传感器温度采集信号-断路" clickable="true" index="2" faultType="open" />
-                <Fault text="温度压力传感器温度采集信号-虚接" clickable="true" index="2" faultType="loose" />
-
-                <Fault text="模式风门反馈信号-短路" clickable="true" index="3" faultType="short" />
-                <Fault text="模式风门反馈信号-断路" clickable="true" index="3" faultType="open" />
-                <Fault text="模式风门反馈信号-虚接" clickable="true" index="3" faultType="loose" />
-
-                <Fault text="电动压缩机CAN-H-短路" clickable="true" index="4" faultType="short" />
-                <Fault text="电动压缩机CAN-H-断路" clickable="true" index="4" faultType="open" />
-                <Fault text="电动压缩机CAN-H-虚接" clickable="true" index="4" faultType="loose" />
-
-                <Fault text="电动压缩机CAN-L-短路" clickable="true" index="5" faultType="short" />
-                <Fault text="电动压缩机CAN-L-断路" clickable="true" index="5" faultType="open" />
-                <Fault text="电动压缩机CAN-L-虚接" clickable="true" index="5" faultType="loose" />
+                <!-- 短路对象：通讯A、B互短 -->
+                <Fault text="显示屏通讯A 短路" clickable="true" index="1" faultType="short" />
+                <Fault text="显示屏通讯A 断路" clickable="true" index="1" faultType="open" />
+                <Fault text="显示屏通讯A 虚接" clickable="true" index="1" faultType="loose" />
+                <!-- 短路对象：通讯A、B互短 -->
+                <Fault text="显示屏通讯B 短路" clickable="true" index="2" faultType="short" />
+                <Fault text="显示屏通讯B 断路" clickable="true" index="2" faultType="open" />
+                <Fault text="显示屏通讯B 虚接" clickable="true" index="2" faultType="loose" />
+                <!-- 短路对象：VCC短 -->
+                <Fault text="霍尔信号CH1-HALL 短路" clickable="true" index="3" faultType="short" />
+                <Fault text="霍尔信号CH1-HALL 断路" clickable="true" index="3" faultType="open" />
+                <Fault text="霍尔信号CH1-HALL 虚接" clickable="true" index="3" faultType="loose" />
+                <!-- 短路对象：CC和CP互短 -->
+                <Fault text="交流充电CC信号 短路" clickable="true" index="4" faultType="short" />
+                <Fault text="交流充电CC信号 断路" clickable="true" index="4" faultType="open" />
+                <Fault text="交流充电CC信号 虚接" clickable="true" index="4" faultType="loose" />
+                <!-- 短路对象：CC和CP互短 -->
+                <Fault text="交流充电CP信号 短路" clickable="true" index="5" faultType="short" />
+                <Fault text="交流充电CP信号 断路" clickable="true" index="5" faultType="open" />
+                <Fault text="交流充电CP信号 虚接" clickable="true" index="5" faultType="loose" />
+                <!-- 短路对象：CAN-H和CAN-L -->
+                <Fault text="交流充电CAN-H 短路" clickable="true" index="6" faultType="short" />
+                <Fault text="交流充电CAN-H 断路" clickable="true" index="6" faultType="open" />
+                <Fault text="交流充电CAN-H 虚接" clickable="true" index="6" faultType="loose" />
+                <!-- 短路对象：CAN-H和CAN-L -->
+                <Fault text="交流充电CAN-L 短路" clickable="true" index="7" faultType="short" />
+                <Fault text="交流充电CAN-L 断路" clickable="true" index="7" faultType="open" />
+                <Fault text="交流充电CAN-L 虚接" clickable="true" index="7" faultType="loose" />
             </Section>
         </Page>
     </FaultPages>

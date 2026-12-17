@@ -219,6 +219,7 @@ ToolBar {
 
         ToolButton {
             text: "诊断结果"
+            visible: Qt.platform.os === "android"
             ToolTip.visible: hovered
             ToolTip.text: "查看诊断结果"
             onClicked: {

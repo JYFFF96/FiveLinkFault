@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppConfig>
+    <AppTitle>交直流充电桩故障设置软件</AppTitle>
+    <Commands>
+        <ResetFrame>#ID:0;R:1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20;RS:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0;C:1,2,3,4,5,6,7,8,9,10,11,12;CS:0,0,0,0,0,0,0,0,0,0,0,0;%</ResetFrame>
+        <ReadFrame>#ID:0;READ;%</ReadFrame>
+        <ResetFrame>#ID:1;R:1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20;RS:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0;C:1,2,3,4,5,6,7,8,9,10,11,12;CS:0,0,0,0,0,0,0,0,0,0,0,0;%</ResetFrame>
+        <ReadFrame>#ID:1;READ;%</ReadFrame>
+    </Commands>
+    <FaultPages>
+        <Page id="fiveLink" title="交直流充电桩故障设置">
+            <Section title="电源系统故障设置">
+                <Fault text="直流控制主板12V- 短路" clickable="true" index="1" faultType="short"/>
+                <Fault text="直流控制主板12V- 断路" clickable="true" index="1" faultType="open"/>
+                <Fault text="直流控制主板12V- 虚接" clickable="true" index="1" faultType="loose"/>
+                <Fault text="负接触器12V- 短路" clickable="true" index="2" faultType="short"/>
+                <Fault text="负接触器12V- 断路" clickable="true" index="2" faultType="open"/>
+                <Fault text="负接触器12V- 虚接" clickable="true" index="2" faultType="loose"/>
+                <Fault text="直流电流表12V+ 短路" clickable="true" index="3" faultType="short"/>
+                <Fault text="直流电流表12V+ 断路" clickable="true" index="3" faultType="open"/>
+                <Fault text="直流电流表12V+ 虚接" clickable="true" index="3" faultType="loose"/>
+                <Fault text="直流电流表12V- 短路" clickable="true" index="4" faultType="short"/>
+                <Fault text="直流电流表12V- 断路" clickable="true" index="4" faultType="open"/>
+                <Fault text="直流电流表12V- 虚接" clickable="true" index="4" faultType="loose"/>
+                <Fault text="A+(12V+) 短路" clickable="true" index="5" faultType="short"/>
+                <Fault text="A+(12V+) 断路" clickable="true" index="5" faultType="open"/>
+                <Fault text="A+(12V+) 虚接" clickable="true" index="5" faultType="loose"/>
+                <Fault text="A-(12V-) 短路" clickable="true" index="6" faultType="short"/>
+                <Fault text="A-(12V-) 断路" clickable="true" index="6" faultType="open"/>
+                <Fault text="A-(12V-) 虚接" clickable="true" index="6" faultType="loose"/>
+                <Fault text="CC1信号 短路" clickable="true" index="7" faultType="short"/>
+                <Fault text="CC1信号 断路" clickable="true" index="7" faultType="open"/>
+                <Fault text="CC1信号 虚接" clickable="true" index="7" faultType="loose"/>
+                <Fault text="充电枪温度T2+ 短路" clickable="true" index="8" faultType="short"/>
+                <Fault text="充电枪温度T2+ 断路" clickable="true" index="8" faultType="open"/>
+                <Fault text="充电枪温度T2+ 虚接" clickable="true" index="8" faultType="loose"/>
+                <Fault text="充电枪温度T- 短路" clickable="true" index="9" faultType="short"/>
+                <Fault text="充电枪温度T- 断路" clickable="true" index="9" faultType="open"/>
+                <Fault text="充电枪温度T- 虚接" clickable="true" index="9" faultType="loose"/>
+                <Fault text="充电枪温度T1+ 短路" clickable="true" index="10" faultType="short"/>
+                <Fault text="充电枪温度T1+ 断路" clickable="true" index="10" faultType="open"/>
+                <Fault text="充电枪温度T1+ 虚接" clickable="true" index="10" faultType="loose"/>
+                <Fault text="充电枪锁状态1-12V+ 短路" clickable="true" index="11" faultType="short"/>
+                <Fault text="充电枪锁状态1-12V+ 断路" clickable="true" index="11" faultType="open"/>
+                <Fault text="充电枪锁状态1-12V+ 虚接" clickable="true" index="11" faultType="loose"/>
+                <Fault text="充电枪锁状态2-12V- 短路" clickable="true" index="12" faultType="short"/>
+                <Fault text="充电枪锁状态2-12V- 断路" clickable="true" index="12" faultType="open"/>
+                <Fault text="充电枪锁状态2-12V- 虚接" clickable="true" index="12" faultType="loose"/>
+                <Fault text="充电枪锁EL- 短路" clickable="true" index="13" faultType="short"/>
+                <Fault text="充电枪锁EL- 断路" clickable="true" index="13" faultType="open"/>
+                <Fault text="充电枪锁EL- 虚接" clickable="true" index="13" faultType="loose"/>
+                <Fault text="充电枪锁EL+ 短路" clickable="true" index="14" faultType="short"/>
+                <Fault text="充电枪锁EL+ 断路" clickable="true" index="14" faultType="open"/>
+                <Fault text="充电枪锁EL+ 虚接" clickable="true" index="14" faultType="loose"/>
+                <Fault text="充电枪锁驱动模块12V- 短路" clickable="true" index="15" faultType="short"/>
+                <Fault text="充电枪锁驱动模块12V- 断路" clickable="true" index="15" faultType="open"/>
+                <Fault text="充电枪锁驱动模块12V- 虚接" clickable="true" index="15" faultType="loose"/>
+                <Fault text="充电枪锁驱动模块12V+ 短路" clickable="true" index="16" faultType="short"/>
+                <Fault text="充电枪锁驱动模块12V+ 断路" clickable="true" index="16" faultType="open"/>
+                <Fault text="充电枪锁驱动模块12V+ 虚接" clickable="true" index="16" faultType="loose"/>
+                <Fault text="CP信号 短路" clickable="true" index="17" faultType="short"/>
+                <Fault text="CP信号 断路" clickable="true" index="17" faultType="open"/>
+                <Fault text="CP信号 虚接" clickable="true" index="17" faultType="loose"/>
+            </Section>
+            <Section title="通讯系统故障设置">
+                <Fault text="S+信号(CAN-H) 短路" clickable="true" index="1" faultType="short"/>
+                <Fault text="S+信号(CAN-H) 断路" clickable="true" index="1" faultType="open"/>
+                <Fault text="S+信号(CAN-H) 虚接" clickable="true" index="1" faultType="loose"/>
+                <Fault text="S-信号(CAN-L) 短路" clickable="true" index="2" faultType="short"/>
+                <Fault text="S-信号(CAN-L) 断路" clickable="true" index="2" faultType="open"/>
+                <Fault text="S-信号(CAN-L) 虚接" clickable="true" index="2" faultType="loose"/>
+                <Fault text="电源模块CAN-H 短路" clickable="true" index="3" faultType="short"/>
+                <Fault text="电源模块CAN-H 断路" clickable="true" index="3" faultType="open"/>
+                <Fault text="电源模块CAN-H 虚接" clickable="true" index="3" faultType="loose"/>
+                <Fault text="电源模块CAN-L 短路" clickable="true" index="4" faultType="short"/>
+                <Fault text="电源模块CAN-L 断路" clickable="true" index="4" faultType="open"/>
+                <Fault text="电源模块CAN-L 虚接" clickable="true" index="4" faultType="loose"/>
+                <Fault text="直流电表485A 短路" clickable="true" index="5" faultType="short"/>
+                <Fault text="直流电表485A 断路" clickable="true" index="5" faultType="open"/>
+                <Fault text="直流电表485A 虚接" clickable="true" index="5" faultType="loose"/>
+                <Fault text="直流电表485B 短路" clickable="true" index="6" faultType="short"/>
+                <Fault text="直流电表485B 断路" clickable="true" index="6" faultType="open"/>
+                <Fault text="直流电表485B 虚接" clickable="true" index="6" faultType="loose"/>
+                <Fault text="交流充电桩显示屏5V+ 短路" clickable="true" index="7" faultType="short"/>
+                <Fault text="交流充电桩显示屏5V+ 断路" clickable="true" index="7" faultType="open"/>
+                <Fault text="交流充电桩显示屏5V+ 虚接" clickable="true" index="7" faultType="loose"/>
+                <Fault text="交流充电桩显示屏TX 短路" clickable="true" index="8" faultType="short"/>
+                <Fault text="交流充电桩显示屏TX 断路" clickable="true" index="8" faultType="open"/>
+                <Fault text="交流充电桩显示屏TX 虚接" clickable="true" index="8" faultType="loose"/>
+                <Fault text="交流充电桩显示屏RX 短路" clickable="true" index="9" faultType="short"/>
+                <Fault text="交流充电桩显示屏RX 断路" clickable="true" index="9" faultType="open"/>
+                <Fault text="交流充电桩显示屏RX 虚接" clickable="true" index="9" faultType="loose"/>
+                <Fault text="交流充电桩刷卡板5V+ 短路" clickable="true" index="10" faultType="short"/>
+                <Fault text="交流充电桩刷卡板5V+ 断路" clickable="true" index="10" faultType="open"/>
+                <Fault text="交流充电桩刷卡板5V+ 虚接" clickable="true" index="10" faultType="loose"/>
+                <Fault text="交流充电桩刷卡板TX 短路" clickable="true" index="11" faultType="short"/>
+                <Fault text="交流充电桩刷卡板TX 断路" clickable="true" index="11" faultType="open"/>
+                <Fault text="交流充电桩刷卡板TX 虚接" clickable="true" index="11" faultType="loose"/>
+                <Fault text="交流充电桩刷卡板RX 短路" clickable="true" index="12" faultType="short"/>
+                <Fault text="交流充电桩刷卡板RX 断路" clickable="true" index="12" faultType="open"/>
+                <Fault text="交流充电桩刷卡板RX 虚接" clickable="true" index="12" faultType="loose"/>
+            </Section>
+        </Page>
+    </FaultPages>
+</AppConfig>
